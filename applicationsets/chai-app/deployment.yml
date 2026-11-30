@@ -12,7 +12,7 @@ spec:
       labels:
         app: chai-app
     spec:
-      container:
+      containers:
       - name: chai-app
         image: trainwithshubham/chai-devopsssss:v1.0.0
         ports:
