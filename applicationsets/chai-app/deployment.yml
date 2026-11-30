@@ -9,7 +9,7 @@ spec:
       app: chai-app
   template:
     metadata:
-      Labels:
+      labels:
         app: chai-app
     spec:
       container:
