@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: chai-app
-        image: trainwithshubham/chai-devopsssss:v1.0.0
+        image: amitabhdevops/online-shop:latest
         ports:
         - containerPort: 3000
         env:
